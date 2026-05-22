@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="menu-panel">
+
+        <div class="top-bar">
+            <h1>Dos Restaurant POS</h1>
+
+            <input type="text" id="searchInput" placeholder="Search food...">
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+
+            <div class="menu-item">
+
+                <img src="images/burger.jpg" alt="Burger">
+
+                <h3>Burger</h3>
+
+                <p>₱120</p>
+
+                <button onclick="addToCart('Burger',120)">
+                    Add
+                  </button>
+
+            </div>
+
+            <div class="menu-item">
+
+                <img src="images/fries.jpg" alt="Fries">
+
+                <h3>Fries</h3>
+
+                <p>₱80</p>
+
+               <button onclick="addToCart('Fries',80)">
+               Add
+             </button>
+
+            </div>
+
+            <div class="menu-item">
+
+                <img src="images/pizza.jpg" alt="Fries">
+
+                <h3>Pizza</h3>
+
+                <p>₱250</p>
+
+                <button onclick="addToCart('Pizza',250)">
+                 Add
+                </button>
+
+            </div>
+
+            <div class="menu-item">
+
+                <img src="images/milktea.jpg" alt="Fries">
+
+                <h3>Milk Tea</h3>
+
+                <p>₱90</p>
+
+                <button onclick="addToCart('Milk Tea',90)">
+                    Add
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="cart-panel">
+
+        <h2>Orders</h2>
+
+        <div id="cartItems"></div>
+
+        <h3>Total: ₱<span id="total">0</span></h3>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Checkout
+        </button>
+
+        <button class="print-btn" onclick="window.print()">
+            Print Receipt
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
